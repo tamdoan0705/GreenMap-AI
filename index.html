@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Đăng nhập - GreenMap</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#005c15",
+              "surface-variant": "#dfdcdc",
+              "background": "#f9f6f5",
+              "error": "#b02500",
+              "surface-container-highest": "#dfdcdc",
+              "error-dim": "#b92902",
+              "error-container": "#f95630",
+              "surface-tint": "#4CAF50",
+              "tertiary-container": "#7fe6db",
+              "tertiary-fixed-dim": "#71d7cd",
+              "on-tertiary-fixed": "#003e39",
+              "primary-dim": "#3d8b40",
+              "tertiary-fixed": "#7fe6db",
+              "primary": "#4CAF50",
+              "on-surface": "#2f2f2e",
+              "on-secondary": "#cfffcc",
+              "inverse-primary": "#9df197",
+              "primary-fixed-dim": "#90e28a",
+              "on-tertiary-container": "#00534d",
+              "inverse-on-surface": "#9e9c9c",
+              "secondary-container": "#abf4ac",
+              "surface": "#f9f6f5",
+              "on-secondary-container": "#185e27",
+              "on-error-container": "#520c00",
+              "secondary-dim": "#165c25",
+              "surface-bright": "#f9f6f5",
+              "inverse-surface": "#0e0e0e",
+              "on-tertiary-fixed-variant": "#005d57",
+              "tertiary-dim": "#005a54",
+              "surface-dim": "#d6d4d3",
+              "outline-variant": "#afadac",
+              "on-surface-variant": "#5c5b5b",
+              "on-error": "#ffefec",
+              "surface-container-low": "#f3f0ef",
+              "on-primary-fixed-variant": "#12661e",
+              "secondary": "#246830",
+              "primary-container": "#9df197",
+              "on-primary-fixed": "#00460e",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-fixed": "#004a18",
+              "tertiary": "#006760",
+              "primary-fixed": "#9df197",
+              "outline": "#787676",
+              "surface-container-high": "#e4e2e1",
+              "secondary-fixed-dim": "#9ee59f",
+              "on-tertiary": "#bffff7",
+              "on-background": "#2f2f2e",
+              "surface-container": "#eae7e7",
+              "secondary-fixed": "#abf4ac",
+              "on-secondary-fixed-variant": "#246830",
+              "on-primary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f9f6f5; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="text-on-surface antialiased overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-[#f9f6f5] dark:bg-stone-900 shadow-[0_20px_40px_rgba(47,47,46,0.06)]">
+<nav class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<a class="text-2xl font-bold tracking-tight text-[#4CAF50] dark:text-green-500" href="dang-nhap.html">GreenMap</a>
+</nav>
+</header>
+<!-- Main Content: Login Split Screen -->
+<main class="min-h-screen flex pt-16">
+<!-- Left Side: Environmental Imagery -->
+<section class="hidden lg:flex lg:w-1/2 relative overflow-hidden">
+<img alt="Green Environment" class="absolute inset-0 w-full h-full object-cover" data-alt="expansive lush green forest canopy seen from above with soft misty morning sunlight filtering through the trees" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiuieEjwQPoDcVYuCNho3owkGDjLRuwfnLEQXu54P-qlVza1jE95Gh_YuAYrlEcX968Lv2naE8lQpEccJ-uCMQtUrXP_zdig6eFS6vkG9AR-73YNHFiXyLRgnCrlioAOxEYR_etZhqJkr5JU4u_qHBVSeHdF5BQ3D4n99YTU8_rY_jDM2qvjB4ApsPlWObwGyarfmBgrQUVh3e-YVlaQXztCu0jFfWP41oVlbBUGIOBiL3t6Jpzj5UtnmIhX4Ln7ILHX_05yzp1qE"/>
+<div class="absolute inset-0 bg-primary/20 backdrop-brightness-75 flex flex-col justify-end p-20 text-white">
+<h1 class="text-5xl font-extrabold tracking-tight mb-6 leading-tight">Góp phần xây dựng <br/>tương lai xanh</h1>
+<p class="text-xl font-medium opacity-90 max-w-md leading-relaxed">Mỗi hành động nhỏ đều mang lại sự thay đổi lớn cho môi trường của chúng ta.</p>
+</div>
+</section>
+<!-- Right Side: Login Form -->
+<section class="w-full lg:w-1/2 flex items-center justify-center p-8 md:p-16 bg-surface">
+<div class="w-full max-w-md space-y-12">
+<div class="space-y-4">
+<h2 class="text-3xl font-bold text-on-surface tracking-tight">Chào mừng trở lại</h2>
+<p class="text-on-surface-variant text-lg">Vui lòng đăng nhập vào tài khoản của bạn để tiếp tục hành trình xanh.</p>
+</div>
+<form action="dang-nhap.html" class="space-y-8" method="GET">
+<div class="space-y-6">
+<!-- Email Input -->
+<div class="space-y-2">
+<label class="block text-sm font-bold tracking-wider text-on-surface-variant uppercase" for="email">Email</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">mail</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-low rounded-xl border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all text-on-surface placeholder-outline-variant" id="email" placeholder="example@greenmap.vn" required="" type="email"/>
+</div>
+</div>
+<!-- Password Input -->
+<div class="space-y-2">
+<div class="flex justify-between items-center">
+<label class="block text-sm font-bold tracking-wider text-on-surface-variant uppercase" for="password">Mật khẩu</label>
+<a class="text-sm font-medium text-primary hover:underline transition-all" href="#">Quên mật khẩu?</a>
+</div>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">lock</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-low rounded-xl border-none focus:ring-2 focus:ring-primary focus:bg-surface-container-lowest transition-all text-on-surface" id="password" placeholder="••••••••" required="" type="password"/>
+</div>
+</div>
+</div>
+<div class="flex items-center space-x-3">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary" id="remember" type="checkbox"/>
+<label class="text-sm text-on-surface-variant font-medium cursor-pointer" for="remember">Ghi nhớ đăng nhập</label>
+</div>
+<button class="w-full py-4 px-6 bg-primary text-on-primary font-bold rounded-full text-lg shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-95 transition-all duration-300" type="submit">
+                        Đăng nhập
+                    </button>
+</form>
+<div class="text-center space-y-6">
+<div class="relative py-4">
+<div class="absolute inset-0 flex items-center"><div class="w-full border-t border-surface-container-highest"></div></div>
+<div class="relative flex justify-center text-sm uppercase"><span class="px-4 bg-surface text-on-surface-variant font-semibold tracking-widest">Hoặc</span></div>
+</div>
+<p class="text-on-surface-variant">Bạn chưa có tài khoản? 
+                        <a class="text-primary font-bold hover:underline transition-all" href="#">Đăng ký ngay</a>
+</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#eae7e7] dark:bg-stone-900 py-12">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 max-w-7xl mx-auto space-y-6 md:space-y-0">
+<div class="text-lg font-bold text-[#4CAF50]">GreenMap</div>
+<div class="flex gap-8">
+<a class="text-[#5c5b5b] dark:text-stone-500 hover:text-[#4CAF50] transition-colors text-sm tracking-wide" href="dang-nhap.html">Trang chủ</a>
+<a class="text-[#5c5b5b] dark:text-stone-500 hover:text-[#4CAF50] transition-colors text-sm tracking-wide" href="cam-nang.html">Cẩm nang</a>
+<a class="text-[#5c5b5b] dark:text-stone-500 hover:text-[#4CAF50] transition-colors text-sm tracking-wide" href="ban-do.html">Bản đồ</a>
+<a class="text-[#5c5b5b] dark:text-stone-500 hover:text-[#4CAF50] transition-colors text-sm tracking-wide" href="voucher.html">Voucher</a>
+<a class="text-[#5c5b5b] dark:text-stone-500 hover:text-[#4CAF50] transition-colors text-sm tracking-wide" href="ca-nhan.html">Cá nhân</a>
+<a class="text-[#5c5b5b] dark:text-stone-500 hover:text-[#4CAF50] transition-colors text-sm tracking-wide" href="#">Điều khoản</a>
+</div>
+<div class="text-sm tracking-wide text-[#5c5b5b] dark:text-stone-500">
+                © 2026 GreenMap. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>

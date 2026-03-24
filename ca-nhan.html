@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cá nhân - GreenMap</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#002107",
+              "surface-variant": "#dfdcdc",
+              "background": "#f9f6f5",
+              "error": "#b02500",
+              "surface-container-highest": "#dfdcdc",
+              "error-dim": "#b92902",
+              "error-container": "#f95630",
+              "surface-tint": "#4CAF50",
+              "tertiary-container": "#7fe6db",
+              "tertiary-fixed-dim": "#71d7cd",
+              "on-tertiary-fixed": "#003e39",
+              "primary-dim": "#3d8b40",
+              "tertiary-fixed": "#7fe6db",
+              "primary": "#4CAF50",
+              "on-surface": "#2f2f2e",
+              "on-secondary": "#ffffff",
+              "inverse-primary": "#9df197",
+              "primary-fixed-dim": "#90e28a",
+              "on-tertiary-container": "#00534d",
+              "inverse-on-surface": "#9e9c9c",
+              "secondary-container": "#abf4ac",
+              "surface": "#f9f6f5",
+              "on-secondary-container": "#002107",
+              "on-error-container": "#520c00",
+              "secondary-dim": "#165c25",
+              "surface-bright": "#f9f6f5",
+              "inverse-surface": "#0e0e0e",
+              "on-tertiary-fixed-variant": "#005d57",
+              "tertiary-dim": "#005a54",
+              "surface-dim": "#d6d4d3",
+              "outline-variant": "#afadac",
+              "on-surface-variant": "#5c5b5b",
+              "on-error": "#ffefec",
+              "surface-container-low": "#f3f0ef",
+              "on-primary-fixed-variant": "#12661e",
+              "secondary": "#4CAF50",
+              "primary-container": "#cfffcc",
+              "on-primary-fixed": "#002107",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-fixed": "#002107",
+              "tertiary": "#006760",
+              "primary-fixed": "#cfffcc",
+              "outline": "#787676",
+              "surface-container-high": "#e4e2e1",
+              "secondary-fixed-dim": "#9ee59f",
+              "on-tertiary": "#bffff7",
+              "on-background": "#2f2f2e",
+              "surface-container": "#eae7e7",
+              "secondary-fixed": "#abf4ac",
+              "on-secondary-fixed-variant": "#246830",
+              "on-primary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+    </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 bg-[#f9f6f5] dark:bg-stone-900 shadow-[0_2px_15px_rgba(0,0,0,0.05)]">
+<nav class="flex justify-between items-center w-full px-8 h-20 max-w-7xl mx-auto font-['Inter'] antialiased">
+<div class="text-2xl font-bold tracking-tight text-[#4CAF50]">GreenMap</div>
+<div class="hidden md:flex items-center justify-center flex-1 space-x-10 text-base tracking-wide">
+<a class="text-[#5c5b5b] dark:text-stone-400 hover:text-[#4CAF50] transition-colors" href="dang-nhap.html">Trang chủ</a>
+<a class="text-[#5c5b5b] dark:text-stone-400 hover:text-[#4CAF50] transition-colors" href="cam-nang.html">Cẩm nang</a>
+<a class="text-[#5c5b5b] dark:text-stone-400 hover:text-[#4CAF50] transition-colors" href="ban-do.html">Bản đồ</a>
+<a class="text-[#5c5b5b] dark:text-stone-400 hover:text-[#4CAF50] transition-colors" href="voucher.html">Voucher</a>
+<a class="text-[#4CAF50] font-semibold border-b-2 border-[#4CAF50] pb-1" href="ca-nhan.html">Cá nhân</a>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-primary cursor-pointer">menu</span>
+</div>
+<div class="hidden md:block w-[100px]"></div>
+</nav>
+</header>
+<main class="max-w-7xl mx-auto px-8 py-12 md:py-32">
+<!-- Bento Grid Layout for Profile -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12">
+<!-- User Identity Card -->
+<div class="md:col-span-4 space-y-8">
+<div class="bg-surface-container-lowest rounded-xl p-8 flex flex-col items-center text-center shadow-sm">
+<div class="relative mb-6">
+<img alt="User Profile" class="w-32 h-32 rounded-full object-cover ring-4 ring-secondary-container" data-alt="portrait of a young smiling man in casual attire, soft natural window lighting, clean minimal indoor background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAV8j9GK7dJ35AQuDhea9tKuw8oQLPZC626Zc4CBwB_HCDUS-e90CiqyKMCsECDZfOjbfDdJcePO3QidBNHSJRQgs-xmBLbx1XqaDfWT-cRmKUlWr1PohYGGQPL_FLs4AiT4Q9xwH4XcOo7ioyXFQmwweYCxj7CYGBneAeKMTfmj08PnO4D0Xp9NQpKgEtKLnUtxHxftSsvSjRB8BYgbMdjdUykJMQC2H0ZqiT9AWyxpXc7RRzkWJzD6TUWFF8UIkkGZuhGi-4X-n8"/>
+<div class="absolute bottom-1 right-1 bg-primary text-on-primary rounded-full p-2 flex items-center justify-center">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<h1 class="text-2xl font-bold tracking-tight text-on-surface mb-1">Nguyễn Minh Quân</h1>
+<p class="text-on-surface-variant text-sm tracking-wide mb-6">Thành viên Bạch Kim</p>
+<button class="w-full bg-primary text-on-primary py-3 rounded-full font-medium hover:bg-primary-dim transition-transform active:scale-95">
+                        Chỉnh sửa hồ sơ
+                    </button>
+<div class="mt-10 w-full text-left space-y-4">
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined">mail</span>
+<span class="text-sm">minhquan.eco@gmail.com</span>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined">location_on</span>
+<span class="text-sm">91 Chùa Láng, Hà Nội</span>
+</div>
+</div>
+</div>
+<!-- Achievements Card -->
+<div class="bg-surface-container-low rounded-xl p-8">
+<h3 class="text-sm font-bold tracking-widest text-on-surface-variant uppercase mb-6">Thành tựu</h3>
+<div class="flex flex-wrap gap-4">
+<div class="bg-surface-container-highest p-3 rounded-lg" title="Chiến binh Xanh">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">eco</span>
+</div>
+<div class="bg-surface-container-highest p-3 rounded-lg" title="Người đi bộ tích cực">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">directions_walk</span>
+</div>
+<div class="bg-surface-container-highest p-3 rounded-lg" title="Nhà từ thiện">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">volunteer_activism</span>
+</div>
+<div class="bg-surface-container-highest p-3 rounded-lg opacity-40 grayscale" title="Chưa đạt được">
+<span class="material-symbols-outlined text-on-surface-variant">forest</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Eco Points & History -->
+<div class="md:col-span-8 space-y-8">
+<!-- Impact Scorecard -->
+<div class="bg-primary text-on-primary rounded-xl p-10 flex flex-col md:flex-row items-center justify-between gap-8 overflow-hidden relative shadow-md">
+<div class="relative z-10">
+<p class="text-on-primary opacity-80 font-medium mb-2">Tổng điểm ECO Points</p>
+<div class="flex items-baseline gap-2">
+<span class="text-6xl font-extrabold tracking-tighter">1,240</span>
+<span class="text-xl font-medium">pts</span>
+</div>
+<div class="mt-6 flex items-center gap-3 bg-white/20 rounded-full px-4 py-2 w-fit">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span class="text-sm font-medium">+12% so với tháng trước</span>
+</div>
+</div>
+<div class="relative flex items-center justify-center">
+<div class="w-40 h-40 rounded-full bg-white/10 flex items-center justify-center border-4 border-white/20">
+<span class="material-symbols-outlined text-7xl text-white">compost</span>
+</div>
+<div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 blur-3xl rounded-full"></div>
+</div>
+</div>
+<!-- Point History -->
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-sm">
+<div class="flex justify-between items-center mb-10">
+<h2 class="text-xl font-bold text-on-surface">Lịch sử tích điểm</h2>
+<button class="text-primary font-medium hover:underline text-sm">Xem tất cả</button>
+</div>
+<div class="space-y-6">
+<!-- History Item 1 -->
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl">
+<div class="flex items-center gap-5">
+<div class="w-12 h-12 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">recycling</span>
+</div>
+<div>
+<p class="font-semibold text-on-surface">Quyên góp rác thải nhựa</p>
+<p class="text-xs text-on-surface-variant">15 tháng 10, 2025 • Trạm Chùa Láng</p>
+</div>
+</div>
+<span class="text-xl font-bold text-[#4CAF50]">+50</span>
+</div>
+<!-- History Item 2 -->
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl">
+<div class="flex items-center gap-5">
+<div class="w-12 h-12 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">directions_bike</span>
+</div>
+<div>
+<p class="font-semibold text-on-surface">Di chuyển xanh (5km)</p>
+<p class="text-xs text-on-surface-variant">14 tháng 10, 2025 • Apple Health</p>
+</div>
+</div>
+<span class="text-xl font-bold text-[#4CAF50]">+25</span>
+</div>
+<!-- History Item 3 -->
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl">
+<div class="flex items-center gap-5">
+<div class="w-12 h-12 bg-secondary-container text-on-secondary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">shopping_cart</span>
+</div>
+<div>
+<p class="font-semibold text-on-surface">Mua sắm tại Green Store</p>
+<p class="text-xs text-on-surface-variant">12 tháng 10, 2025 • VinMart Võ Chí Công</p>
+</div>
+</div>
+<span class="text-xl font-bold text-[#4CAF50]">+120</span>
+</div>
+<!-- History Item 4 -->
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl">
+<div class="flex items-center gap-5">
+<div class="w-12 h-12 bg-error-container/20 text-error rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">redeem</span>
+</div>
+<div>
+<p class="font-semibold text-on-surface">Đổi Voucher Highlands Coffee</p>
+<p class="text-xs text-on-surface-variant">10 tháng 10, 2025 • GreenMap Rewards</p>
+</div>
+</div>
+<span class="text-xl font-bold text-error">-200</span>
+</div>
+</div>
+</div>
+<!-- Eco Goal Section -->
+<div class="bg-surface-container rounded-xl p-8 flex flex-col md:flex-row gap-8 items-center">
+<div class="flex-1">
+<h3 class="text-lg font-bold mb-2">Mục tiêu trồng cây tháng 10</h3>
+<p class="text-on-surface-variant text-sm mb-6">Bạn đã hoàn thành 75% chặng đường để đóng góp 1 cây xanh vào Quỹ Rừng Xanh Việt Nam.</p>
+<div class="w-full bg-surface-variant h-3 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-3/4"></div>
+</div>
+<p class="mt-3 text-xs font-bold text-primary">750 / 1000 ECO Points</p>
+</div>
+<div class="w-32 h-32 flex-shrink-0 bg-surface-container-lowest rounded-full p-4">
+<img alt="Tree Seedling" class="w-full h-full object-contain" data-alt="a small vibrant green tree seedling growing in dark soil, soft focus natural background, warm sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCp7HFQfQf4YT0L2x_fpmXlNAWwhgtTMZEoC8TL4BlNmcdUH8Em18ez9jvGn9lITRn7LnOQIfsEpiMl5Gef0X7OMf8Ql2GMgDbAQ_G89bRbMBbD3JUa5xeEXP-5btH2faSQ3iyDmQXpHNlWqgbC-bAxTlvKv002FzaOnX64aSsV7_8EarplPK7aV0pPKa1Xc6xup4b_DJmuF7A75iQ9pD6glkjsNHNDkLIjRP5r8e6yA8uTjtKa_Gd3YjoPNJdsGHOaS28jjKP4eos"/>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-white dark:bg-stone-900 full-width py-16 mt-20 border-t border-gray-100">
+<div class="flex flex-col md:flex-row justify-between items-start px-8 max-w-7xl mx-auto font-['Inter'] text-sm tracking-wide gap-12">
+<div class="max-w-xs">
+<div class="text-xl font-bold text-[#4CAF50] mb-6">GreenMap</div>
+<p class="text-[#5c5b5b] dark:text-stone-500 mb-8 leading-relaxed">
+                    Kiến tạo lối sống bền vững và bảo vệ môi trường thông qua từng bước chân của bạn.
+                </p>
+<div class="space-y-3">
+<p class="text-[#5c5b5b] dark:text-stone-500 flex items-center gap-3">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+                        Số 91 phố Chùa Láng, Phường Láng, TP. Hà Nội
+                    </p>
+<p class="text-[#5c5b5b] dark:text-stone-500 flex items-center gap-3">
+<span class="material-symbols-outlined text-[18px]">call</span>
+                        1900 1234
+                    </p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-20">
+<div class="flex flex-col space-y-4">
+<span class="text-[#4CAF50] font-bold uppercase text-xs tracking-widest mb-2">Khám phá</span>
+<a class="text-[#5c5b5b] hover:text-[#4CAF50] transition-colors" href="dang-nhap.html">Trang chủ</a>
+<a class="text-[#5c5b5b] hover:text-[#4CAF50] transition-colors" href="cam-nang.html">Cẩm nang</a>
+<a class="text-[#5c5b5b] hover:text-[#4CAF50] transition-colors" href="ban-do.html">Bản đồ</a>
+</div>
+<div class="flex flex-col space-y-4">
+<span class="text-[#4CAF50] font-bold uppercase text-xs tracking-widest mb-2">Cá nhân</span>
+<a class="text-[#5c5b5b] hover:text-[#4CAF50] transition-colors" href="voucher.html">Voucher</a>
+<a class="text-[#4CAF50] font-bold" href="ca-nhan.html">Hồ sơ</a>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-16 pt-8 border-t border-gray-100 text-center">
+<p class="text-[#5c5b5b] dark:text-stone-500 text-xs">© 2026 GreenMap. All rights reserved.</p>
+</div>
+</footer>
+<!-- Mobile Bottom Navigation -->
+<div class="md:hidden fixed bottom-0 left-0 right-0 bg-surface-container/80 backdrop-blur-xl z-50 flex justify-around items-center py-3 border-t shadow-[0_-5px_15px_rgba(0,0,0,0.05)]">
+<a class="flex flex-col items-center text-[#5c5b5b]" href="dang-nhap.html">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] mt-1">Trang chủ</span>
+</a>
+<a class="flex flex-col items-center text-[#5c5b5b]" href="ban-do.html">
+<span class="material-symbols-outlined">map</span>
+<span class="text-[10px] mt-1">Bản đồ</span>
+</a>
+<a class="flex flex-col items-center text-[#4CAF50]" href="ca-nhan.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="text-[10px] mt-1 font-semibold">Cá nhân</span>
+</a>
+</div>
+</body></html>

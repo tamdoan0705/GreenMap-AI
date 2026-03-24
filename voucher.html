@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GreenMap - Voucher</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#4CAF50",
+              "primary-dim": "#43a047",
+              "on-primary": "#ffffff",
+              "on-primary-container": "#002106",
+              "primary-container": "#c8ffc6",
+              "surface-variant": "#dfdcdc",
+              "background": "#f9f6f5",
+              "on-surface": "#2f2f2e",
+              "on-surface-variant": "#5c5b5b",
+              "outline": "#787676",
+              "surface-container": "#eae7e7",
+              "surface-container-low": "#f3f0ef",
+              "surface-container-lowest": "#ffffff",
+              "secondary-container": "#abf4ac",
+              "on-secondary-container": "#185e27",
+              "tertiary-container": "#7fe6db",
+              "on-tertiary-container": "#00534d"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; background-color: #f9f6f5; }
+        .glass-nav {
+            background: #f9f6f5;
+        }
+    </style>
+</head>
+<body class="text-on-surface">
+<!-- Header / Navigation (Unified TopNavBar) -->
+<nav class="fixed top-0 w-full z-50 flex justify-center items-center h-20 px-12 bg-[#f9f6f5] dark:bg-stone-900">
+<div class="max-w-7xl w-full flex justify-between items-center">
+<div class="text-2xl font-bold tracking-tight text-[#4CAF50] dark:text-[#66BB6A] flex-shrink-0">GreenMap</div>
+<!-- Centered Menu Items (Static) -->
+<div class="hidden md:flex flex-grow justify-center items-center space-x-10 font-['Inter'] text-base tracking-wide">
+<a class="text-[#5c5b5b] dark:text-stone-400 hover:text-[#4CAF50] transition-all duration-300 active:opacity-80 active:scale-95" href="dang-nhap.html">Trang chủ</a>
+<a class="text-[#5c5b5b] dark:text-stone-400 hover:text-[#4CAF50] transition-all duration-300 active:opacity-80 active:scale-95" href="cam-nang.html">Cẩm nang</a>
+<a class="text-[#5c5b5b] dark:text-stone-400 hover:text-[#4CAF50] transition-all duration-300 active:opacity-80 active:scale-95" href="ban-do.html">Bản đồ</a>
+<a class="text-[#4CAF50] font-semibold border-b-2 border-[#4CAF50] pb-1" href="voucher.html">Voucher</a>
+<a class="text-[#5c5b5b] dark:text-stone-400 hover:text-[#4CAF50] transition-all duration-300 active:opacity-80 active:scale-95" href="ca-nhan.html">Cá nhân</a>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-[#4CAF50] cursor-pointer">menu</span>
+</div>
+<!-- Spacer to balance logo -->
+<div class="hidden md:block w-[120px]"></div>
+</div>
+</nav>
+<main class="pt-28 pb-20 px-6 max-w-7xl mx-auto">
+<header class="mb-16">
+<h1 class="text-5xl font-extrabold text-primary tracking-tight mb-4">Ưu đãi Xanh</h1>
+<p class="text-on-surface-variant text-lg max-w-2xl leading-relaxed">
+                Đổi điểm tích lũy từ các hoạt động bảo vệ môi trường để nhận ngay mã giảm giá hấp dẫn từ các đối tác đồng hành cùng GreenMap.
+            </p>
+</header>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Voucher 1 -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden hover:shadow-xl transition-all duration-500">
+<div class="h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="vibrant orange shopee logo background with shopping bags and festive environmental confetti" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLMtwnClc91H_5FlPMRBO01aEmpuvmBXP_dwJi1Pqgyn8cCvyGttnQSSLHAVqKQ146_mW5fhJ_FpFRWfQAaPPt1WhvflyrRnbnNij1bZUuAKnPr5YfcHLczH-6djwg-n-m0YQ5mFI17JlcdJhOGcQTFjUUKOMkHQ3P5LiU1Qi3bTexuAMNfeC-L2XNQxYz4_mXdK6czp8T1cvCCRIeiuS2CBcQbtHsY808W1LlypcKkmykEw1fw__5bm_n-L9vN5lbaCamHeYruYo"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase">MUA SẮM</span>
+<div class="flex items-center text-primary font-bold">
+<span class="material-symbols-outlined mr-1 text-sm">potted_plant</span> 500
+                        </div>
+</div>
+<h3 class="text-xl font-bold mb-2">Giảm 50k đơn từ 0đ</h3>
+<p class="text-on-surface-variant text-sm mb-6">Áp dụng cho mọi đơn hàng Shopee khi chọn phương thức thanh toán ví ShopeePay.</p>
+<button class="w-full bg-primary text-on-primary py-3 rounded-full font-semibold hover:bg-primary-dim transition-all active:scale-95">Đổi ngay</button>
+</div>
+</div>
+<!-- Voucher 2 -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden hover:shadow-xl transition-all duration-500">
+<div class="h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="steaming cup of iced coffee on a wooden table with lush tropical garden in the background, warm natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNUptT45CHP6gPobUynfBlcbk8WyPdkazFMbmno0YwObuNt-FaF-mAngcyeGm0A-liiJz238JP913Q-UT1I2L5zTPnzRsSEzBeKRxEOrCp7l3rzMdOBZceuhSMc2Bh2hTQ3ZwB6zeXMHxZXBuS5fiHTknyrEkFW-ghgtiZD3-HQCzLIOB_INV1OYC2OnsyW1OJiK0ly5KZQLGSkuJV8CVM__NE3JzG2oVVbzg1RD1HjwhD58tbaCFZ9R6Mos62N8X8CSvq7Di_KRM"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase">ẨM THỰC</span>
+<div class="flex items-center text-primary font-bold">
+<span class="material-symbols-outlined mr-1 text-sm">potted_plant</span> 350
+                        </div>
+</div>
+<h3 class="text-xl font-bold mb-2">Highlands Coffee - Tặng 1 PhinDi</h3>
+<p class="text-on-surface-variant text-sm mb-6">Tặng ngay 1 ly PhinDi size M khi mua bất kỳ thức uống nào size L tại hệ thống Highlands.</p>
+<button class="w-full bg-primary text-on-primary py-3 rounded-full font-semibold hover:bg-primary-dim transition-all active:scale-95">Đổi ngay</button>
+</div>
+</div>
+<!-- Voucher 3 -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden hover:shadow-xl transition-all duration-500">
+<div class="h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="modern green city street with electric scooter and green trees under clear blue sky, bright morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEKWMoTMrp4qCEjZZc2LCtwS0WyDouR7f3Byd3gnLDBpuqyqceCFRe5QxbCh6P87wTCrhuLLTGQtuePpqKU_A200scLhQtDErLEsdgUgn3N7PIseW49wMML8nOvubI2FxOrN3WwIY4ILpmxEeBjY2rSeP351L2qSFfEkOAwZJ0SpLUaprW8_dR3JI4JTkvPRYfuwX4VhNdlaWTHupRFntCqFUhEHm6J-R93lTLR3YQIreZwlVPGoY312FvLQWuxQZOGcLhQx4H_pY"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase">DI CHUYỂN</span>
+<div class="flex items-center text-primary font-bold">
+<span class="material-symbols-outlined mr-1 text-sm">potted_plant</span> 200
+                        </div>
+</div>
+<h3 class="text-xl font-bold mb-2">GrabCar - Giảm 20% Chuyến Đi</h3>
+<p class="text-on-surface-variant text-sm mb-6">Tiết kiệm chi phí di chuyển xanh cùng GrabCar. Tối đa 30.000đ cho mỗi chuyến đi.</p>
+<button class="w-full bg-primary text-on-primary py-3 rounded-full font-semibold hover:bg-primary-dim transition-all active:scale-95">Đổi ngay</button>
+</div>
+</div>
+<!-- Featured Voucher -->
+<div class="lg:col-span-2 group relative bg-surface-container-lowest rounded-xl overflow-hidden hover:shadow-xl transition-all duration-500 flex flex-col md:flex-row">
+<div class="md:w-1/2 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="minimalist wooden interior of a coffee shop with many indoor plants and reusable ceramic mugs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYAH64-dZhWHf_ojDVDupLQFojHPyTYyyYEEZcwTGWtR2yJLDQ62lvSauQe9EU62Aedc2-yM591f4xyUeJYdEfPz9h_Pw5AyP0tF9fg9Ocorfz5AAuvbfoajAoUrGaYBoqWlHhQBBvN7JiJmJUJbKDSfgIJ3xHmcNi6uVXZlIp9xcFREik_ati307alTlnyvT98y22jBlsZ4hyeuQdBqWZkLTyURdozoqD-2VrZHdMEt99ChX7Mx8Vq85m9dv5jXKwh5Mh9FbI30I"/>
+</div>
+<div class="p-8 md:w-1/2 flex flex-col justify-center">
+<div class="flex justify-between items-start mb-4">
+<span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase">ƯU ĐÃI ĐẶC BIỆT</span>
+<div class="flex items-center text-primary font-bold">
+<span class="material-symbols-outlined mr-1 text-sm">potted_plant</span> 1200
+                        </div>
+</div>
+<h3 class="text-2xl font-bold mb-4">Starbucks - Miễn phí 1 món bất kỳ</h3>
+<p class="text-on-surface-variant text-base mb-8 leading-relaxed">Phần thưởng cao cấp dành cho những "Hiệp sĩ Xanh" tích cực nhất. Áp dụng cho toàn bộ thực đơn nước uống.</p>
+<button class="w-full bg-primary text-on-primary py-4 rounded-full font-semibold hover:bg-primary-dim transition-all active:scale-95">Đổi ngay</button>
+</div>
+</div>
+<!-- Stats Card -->
+<div class="group relative bg-primary-container rounded-xl overflow-hidden hover:shadow-xl transition-all duration-500 p-8 flex flex-col justify-between">
+<div>
+<h3 class="text-2xl font-bold text-on-primary-container mb-4 leading-tight">Gợi ý cho bạn</h3>
+<p class="text-[#005a2e] mb-6 italic">"Mỗi hành động nhỏ đều góp phần tạo nên một hành tinh xanh."</p>
+</div>
+<div class="space-y-4">
+<div class="flex items-center justify-between p-3 bg-white/40 rounded-lg">
+<span class="font-medium text-on-primary-container">Đã đổi: 12 vouchers</span>
+<span class="material-symbols-outlined text-on-primary-container">check_circle</span>
+</div>
+<div class="flex items-center justify-between p-3 bg-white/40 rounded-lg">
+<span class="font-medium text-on-primary-container">Xếp hạng: Bạc</span>
+<span class="material-symbols-outlined text-on-primary-container">workspace_premium</span>
+</div>
+</div>
+</div>
+</div>
+<section class="mt-24 p-12 bg-surface-container rounded-3xl text-center">
+<h2 class="text-3xl font-bold text-primary mb-6">Bạn chưa đủ điểm?</h2>
+<p class="text-on-surface-variant max-w-xl mx-auto mb-10 leading-relaxed">Khám phá bản đồ để tìm các điểm thu gom rác thải tái chế hoặc tham gia các sự kiện dọn dẹp vệ sinh môi trường để tích lũy thêm điểm ngay!</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-full font-bold shadow-lg hover:shadow-primary/20 transition-all active:scale-95 flex items-center justify-center">
+<span class="material-symbols-outlined mr-2">map</span> Xem bản đồ
+                </button>
+<button class="bg-surface-container-lowest text-primary px-10 py-4 rounded-full font-bold shadow-sm hover:bg-white transition-all active:scale-95 flex items-center justify-center">
+                    Tìm sự kiện
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer (Synchronized) -->
+<footer class="bg-[#eae7e7] dark:bg-stone-800 border-t-0 py-16">
+<div class="flex flex-col md:flex-row justify-between items-start px-12 max-w-7xl mx-auto">
+<div class="mb-12 md:mb-0">
+<div class="text-xl font-bold text-[#4CAF50] mb-4">GreenMap</div>
+<p class="text-[#5c5b5b] dark:text-stone-400 text-sm max-w-xs leading-relaxed">
+                    Số 91 phố Chùa Láng, Phường Láng, TP. Hà Nội.
+                </p>
+<p class="text-[#5c5b5b] dark:text-stone-400 text-xs mt-6 opacity-70">© 2026 GreenMap. All rights reserved.</p>
+</div>
+<div class="grid grid-cols-2 gap-16">
+<div>
+<h4 class="text-sm font-bold text-primary mb-6 uppercase tracking-widest">Khám phá</h4>
+<ul class="space-y-4 font-['Inter']">
+<li><a class="text-sm text-[#5c5b5b] dark:text-stone-400 hover:text-[#4CAF50] transition-colors" href="dang-nhap.html">Trang chủ</a></li>
+<li><a class="text-sm text-[#5c5b5b] dark:text-stone-400 hover:text-[#4CAF50] transition-colors" href="cam-nang.html">Cẩm nang</a></li>
+<li><a class="text-sm text-[#5c5b5b] dark:text-stone-400 hover:text-[#4CAF50] transition-colors" href="ban-do.html">Bản đồ</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-sm font-bold text-primary mb-6 uppercase tracking-widest">Tài khoản</h4>
+<ul class="space-y-4 font-['Inter']">
+<li><a class="text-sm text-[#5c5b5b] dark:text-stone-400 hover:text-[#4CAF50] transition-colors" href="ca-nhan.html">Cá nhân</a></li>
+<li><a class="text-sm text-[#5c5b5b] dark:text-stone-400 hover:text-[#4CAF50] transition-colors" href="#">Lịch sử đổi quà</a></li>
+<li><a class="text-sm text-[#5c5b5b] dark:text-stone-400 hover:text-[#4CAF50] transition-colors" href="#">Xếp hạng</a></li>
+</ul>
+</div>
+</div>
+</div>
+</footer>
+<!-- Mobile Navigation -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-gray-100 py-3 px-6 flex justify-between items-center z-50">
+<a class="flex flex-col items-center text-[#5c5b5b]" href="dang-nhap.html">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] mt-1">Trang chủ</span>
+</a>
+<a class="flex flex-col items-center text-[#5c5b5b]" href="cam-nang.html">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="text-[10px] mt-1">Cẩm nang</span>
+</a>
+<a class="flex flex-col items-center text-[#5c5b5b]" href="ban-do.html">
+<span class="material-symbols-outlined">location_on</span>
+<span class="text-[10px] mt-1">Bản đồ</span>
+</a>
+<a class="flex flex-col items-center text-[#4CAF50] font-bold" href="voucher.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">confirmation_number</span>
+<span class="text-[10px] mt-1">Voucher</span>
+</a>
+<a class="flex flex-col items-center text-[#5c5b5b]" href="ca-nhan.html">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] mt-1">Cá nhân</span>
+</a>
+</nav>
+</body></html>
